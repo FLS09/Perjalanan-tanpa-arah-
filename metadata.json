@@ -1,0 +1,6 @@
+{
+  "name": "Perjalanan Tanpa Arah",
+  "description": "A 3D survival road-trip game blending a frantic 60-second evacuation with endless tropical fungal-apocalypse road survival.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
